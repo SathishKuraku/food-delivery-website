@@ -1,0 +1,206 @@
+
+/* Main Menu Page */
+.menu-page {
+  width: 100%;
+  min-height: 100vh;
+  padding: 45px 5%;
+  background: #fffaf6;
+}
+
+/* Menu Heading */
+.menu-heading {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.menu-heading h1 {
+  font-size: 32px;
+  font-weight: 700;
+  color: #292929;
+  margin-bottom: 10px;
+}
+
+.menu-heading p {
+  font-size: 16px;
+  color: #777;
+}
+
+/* Search Bar */
+.menu-search {
+  display: flex;
+  justify-content: center;
+  margin-bottom: 25px;
+}
+
+.menu-search input {
+  width: 100%;
+  max-width: 500px;
+  height: 48px;
+  padding: 0 16px;
+  font-size: 15px;
+  border: 1px solid #ddd;
+  border-radius: 9px;
+  outline: none;
+  background: #fff;
+  transition: 0.3s;
+}
+
+.menu-search input:focus {
+  border-color: #ff6b35;
+  box-shadow: 0 0 0 3px rgba(255, 107, 53, 0.12);
+}
+
+/* Categories */
+.menu-categories {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-bottom: 25px;
+}
+
+.menu-categories button {
+  padding: 10px 23px;
+  border: 1px solid #ddd;
+  border-radius: 25px;
+  background: #fff;
+  color: #292929;
+  font-size: 14px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.menu-categories button:hover {
+  border-color: #ff6b35;
+  color: #ff6b35;
+}
+
+.menu-categories button.active {
+  background: #ff6b35;
+  color: #fff;
+  border-color: #ff6b35;
+}
+
+/* Menu Information */
+.menu-info {
+  margin-bottom: 15px;
+}
+
+.menu-info p {
+  color: #777;
+  font-size: 14px;
+}
+
+/* Food Grid */
+.food-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 25px;
+  align-items: stretch;
+}
+
+/* Loading and Empty Message */
+.menu-message {
+  text-align: center;
+  padding: 60px 15px;
+  font-size: 17px;
+  color: #777;
+}
+
+/* Pagination */
+.pagination {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 40px;
+  padding-bottom: 25px;
+}
+
+.pagination button {
+  min-width: 42px;
+  height: 42px;
+  padding: 0 15px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  background: #fff;
+  color: #333;
+  font-size: 14px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.pagination button:hover:not(:disabled) {
+  background: #fff0e8;
+  border-color: #ff6b35;
+  color: #ff6b35;
+}
+
+.pagination button.active {
+  background: #ff6b35;
+  color: #fff;
+  border-color: #ff6b35;
+}
+
+.pagination button:disabled {
+  opacity: 0.4;
+  cursor: not-allowed;
+}
+
+/* Tablet Responsive */
+@media (max-width: 900px) {
+  .food-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 20px;
+  }
+
+  .menu-page {
+    padding: 35px 4%;
+  }
+}
+
+/* Mobile Responsive */
+@media (max-width: 600px) {
+  .menu-page {
+    padding: 25px 16px;
+  }
+
+  .menu-heading h1 {
+    font-size: 26px;
+  }
+
+  .menu-heading p {
+    font-size: 14px;
+  }
+
+  .menu-search input {
+    max-width: 100%;
+  }
+
+  .menu-categories {
+    gap: 8px;
+  }
+
+  .menu-categories button {
+    padding: 9px 16px;
+    font-size: 13px;
+  }
+
+  .food-grid {
+    grid-template-columns: 1fr;
+    gap: 18px;
+  }
+
+  .pagination {
+    gap: 6px;
+    margin-top: 30px;
+  }
+
+  .pagination button {
+    min-width: 36px;
+    height: 38px;
+    padding: 0 10px;
+  }
+}
